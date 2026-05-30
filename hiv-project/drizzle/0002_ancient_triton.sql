@@ -1,0 +1,1 @@
+ALTER TABLE `assessments` ADD `riskScore` int DEFAULT 0 NOT NULL;
